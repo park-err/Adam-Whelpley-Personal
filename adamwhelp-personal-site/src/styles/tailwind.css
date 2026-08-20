@@ -13,10 +13,8 @@
 
   --color-primary: rgb(var(--v-theme-primary));
   --color-secondary: rgb(var(--v-theme-secondary));
-  --color-success: rgb(var(--v-theme-success));
-  --color-info: rgb(var(--v-theme-info));
-  --color-warning: rgb(var(--v-theme-warning));
-  --color-error: rgb(var(--v-theme-error));
+  --color-accent: rgb(var(--v-theme-accent));
+  --color-title: rgb(var(--v-theme-title));
 
   --breakpoint-*: initial;
   --breakpoint-xs: 0px;

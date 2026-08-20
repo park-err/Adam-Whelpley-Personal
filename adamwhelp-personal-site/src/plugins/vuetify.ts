@@ -17,19 +17,19 @@ export default createVuetify({
         dark: true,
         colors: {
           background: '#1F363D',
+          title: '#9EC1A3',
           primary: '#40798C',
           secondary: '#70A9A1',
           accent: '#9EC1A3',
-          success: '#CFE0C3',
         },
       },
       light: {
         dark: false,
         colors: {
           primary: '#40798C',
+          title: '#1F363D',
           secondary: '#1F363D',
           accent: '#70A9A1',
-          success: '#9EC1A3',
         },
       },
     },

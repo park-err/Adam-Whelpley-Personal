@@ -1,6 +1,6 @@
 <template>
-    <v-sheet class="col-span-2 grid grid-cols-2 gap-2 w-full min-h-100 m-8 bg-(--color-background)">
-        <h2 class="col-span-2 my-5 text-3xl font-bold text-center">Looking to Hire?</h2>
+    <v-sheet class="col-span-2 grid md:grid-cols-2 gap-2 min-h-100 m-8 bg-(--color-background)">
+        <h2 class="col-span-2 my-8 text-3xl font-bold text-center">Looking to Hire?</h2>
         <v-form class="h-full px-10" v-model="isValid" @submit.prevent="promptGemini">
             <v-select
             label="Job Position"
@@ -8,7 +8,6 @@
             variant="outlined"
             :rules="[v => !!v || 'This field is required']"
             :disabled="!appStore.allowFormChange"
-            :loading="appStore.isLoading"
             v-model="jobPos"
             ></v-select>
             <v-textarea 
@@ -17,11 +16,11 @@
             :rules = "[v => !!v || 'Job Description is required', v => v.length <= 1000 || 'Max 1,000 characters']" 
             :disabled="!appStore.allowFormChange"
             variant="outlined" 
-            max-height="200" 
-            :loading="appStore.isLoading"
-            
-            no-resize></v-textarea>
-            <div class="flex justify-end mb-0">
+            max-height="200"
+            no-resize 
+            maxLength="1000"
+            counter="1000"></v-textarea>
+            <div class="flex justify-end my-3">
                 <v-btn type="submit" variant="outlined" :disabled="!isValid">Submit</v-btn>
                 <v-btn class="!ml-4" @click="reset" :disabled="appStore.isLoading" variant="outlined">Reset</v-btn>
             </div>
