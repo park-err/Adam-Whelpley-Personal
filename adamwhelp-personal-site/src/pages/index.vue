@@ -1,10 +1,11 @@
 <template>
+  <v-container class="max-w-screen overflow-x-hidden">
   <div class="my-10">
-    <h1 class="w-full my-5 text-center text-7xl antialiased font-bold uppercase tracking-wider text-(--color-title) font-serif">
+    <h1 class="w-full my-5 text-center text-5xl md:text-7xl antialiased font-bold uppercase tracking-wider text-(--color-title) font-serif">
       Adam<br/>Whelpley
     </h1>
-    <div class="m-10 flex justify-center items-center divide-x-1 divide-solid text-2xl text-center font-light text-(--color-secondary)">
-      <div v-for="position in positions" :key="position" class="px-10">{{ position }}</div>
+    <div class="m-10 flex justify-center items-center divide-x-1 divide-solid text-lg md:text-2xl text-center font-light text-(--color-secondary)">
+      <div v-for="position in positions" :key="position" class="px-5 sm:px-10">{{ position }}</div>
     </div>
   </div>
   <div class="grid lg:grid-cols-3 gap-4 m-5 my-10">
@@ -17,6 +18,7 @@
   <ProjectShowcase :projects="projects" />
   <v-divider class="border-opacity-50 my-10 mx-auto w-6xl" />
   <HireMe />
+  </v-container>
 </template>
 
 <script lang="ts" setup>

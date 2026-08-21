@@ -1,6 +1,6 @@
 <template>
   <h3 class="text-center text-2xl m-3">Featured Projects</h3>
-    <v-container class="flex items-center w-screen">
+    <v-container class="flex items-center w-fit">
         <div class="grid md:grid-cols-2 gap-10">
           <v-card
           v-for="project in projects"

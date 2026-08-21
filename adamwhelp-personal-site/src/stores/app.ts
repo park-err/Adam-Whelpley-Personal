@@ -11,7 +11,7 @@ const quals = `Specializes in Migration, .NET, Blazor, MudBlazor, Node.js, T-SQL
   Technical Documentation, Client Support, Data Analysis, Automation, LLMs, Agentic AI, 
   Visual FoxPro, xUnit, Selenium, Vue.js, AWS Bedrock, Full-Stack Development`;
 
-const defaultHireMeText = 'Use the form to the left to generate a summary of how I could make an excellent addition to your team...'
+const defaultHireMeText = 'Use the form to generate a summary of how I could make an excellent addition to your team...'
 
 interface AppState {
   isLoading: boolean,

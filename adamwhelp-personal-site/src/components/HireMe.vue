@@ -1,6 +1,6 @@
 <template>
-    <v-sheet class="col-span-2 grid md:grid-cols-2 gap-2 min-h-100 m-8 bg-(--color-background)">
-        <h2 class="col-span-2 my-8 text-3xl font-bold text-center">Looking to Hire?</h2>
+    <v-sheet class="grid md:grid-cols-2 gap-2 min-h-100 m-8 bg-(--color-background)">
+        <h2 class="md:col-span-2 my-8 text-3xl font-bold text-center">Looking to Hire?</h2>
         <v-form class="h-full px-10" v-model="isValid" @submit.prevent="promptGemini">
             <v-select
             label="Job Position"
@@ -25,7 +25,7 @@
                 <v-btn class="!ml-4" @click="reset" :disabled="appStore.isLoading" variant="outlined">Reset</v-btn>
             </div>
         </v-form>
-        <div class="font-mono px-10 whitespace-pre-wrap">{{ appStore.hireMeText }}<span
+        <div class="font-mono px-10 whitespace-pre-wrap mt-10 md:mt-0">{{ appStore.hireMeText }}<span
             class="inline-block bg-white rounded-full ml-1 w-[1px] h-5 align-middle animate-pulse transition delay-50"
         ></span></div>
     </v-sheet>
